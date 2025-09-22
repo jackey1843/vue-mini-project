@@ -1,0 +1,8 @@
+<view class="list">
+  <image class="logo" src="/images/vue-mini.png"></image>
+  <view class="greeting">{{ greeting }}</view>
+  <view wx:for="{{list}}" wx:key="phone_number">
+    <text>{{index}}: {{item.full_name}}</text>
+    <text>--积分{{item.score}}</text>
+  </view>
+</view>

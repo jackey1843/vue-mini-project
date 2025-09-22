@@ -1,0 +1,8 @@
+{
+  "usingComponents": {},
+  "navigationStyle": "default",
+  "navigationBarBackgroundColor": "#fff",
+  "navigationBarTitleText": "HELLO",
+  "navigationBarTextStyle": "black"
+
+}

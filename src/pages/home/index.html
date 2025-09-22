@@ -1,0 +1,8 @@
+<view class="home">
+  <image class="logo" src="/images/vue-mini.png"></image>
+  <view class="greeting">{{ greeting }}</view>
+  <button bind:tap="gotolist">go to list</button>
+  <button bind:tap="increment">
+    Count is:{{ state.num }},double is:{{ state.num*2 }}
+  </button>
+</view>
